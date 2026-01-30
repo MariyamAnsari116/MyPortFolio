@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mariyam Ansari | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">PortFolio</div>
+  <div class="menu-toggle" id="menuToggle">☰</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <h1>Mariyam Ansari</h1>
+  <p>Frontend Developer • Power Platform • Automation & AI </p>
+</header>
+
+<section id="about" class="reveal">
+  <h2>About Me</h2>
+  <p>
+    Final-year BS Software Engineering student at UBIT, University of Karachi. 
+    Passionate about frontend development, automation, and building real-world solutions using Power Platform, AI tools, and modern web technologies. 
+    Experienced in designing and developing responsive web applications, creating RPA workflows, and implementing AI-driven solutions for data processing and decision-making. 
+    Strong problem-solving skills, teamwork, and a keen interest in creating tools that improve productivity and user experience.
+    Skilled in leveraging technologies like HTML, CSS, JavaScript, Python, Power Apps, Power Automate, Dataverse, and Power BI to build efficient, user-friendly applications. 
+    Successfully delivered projects including AI Website Scraper & Query Engine, Finger Tapping Recognition System, and Medical Reimbursement Automation System.
+     Enthusiastic about learning emerging technologies, optimizing workflows, and contributing to impactful software solutions that solve real-world problems.
+  </p>
+</section>
+
+<section id="skills" class="reveal">
+  <h2>Skills</h2>
+  <ul class="skills-list">
+    <li>HTML, CSS, JavaScript</li>
+    <li>Frontend Development</li>
+    <li>UI / UX Design</li>
+    <li>Power Apps</li>
+    <li>Power Automate</li>
+    <li>Power BI</li>
+    <li>Dataverse</li>
+    <li>Automation & RPA</li>
+    <li>Problem Solving</li>
+    <li>Team Collaboration</li>
+  </ul>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+
+  <div class="card" onclick="openModal('modal1')">
+    <h3>AI Website Scraper & Query Engine</h3>
+    <p>Extracts data from websites and lets users ask questions in natural language. Fast, AI-powered insights from scraped content.
+       Tech: HTML, CSS, JavaScript, Python (BeautifulSoup/Selenium), OpenAI API, SQLite</p>
+  </div>
+
+  <div class="card" onclick="openModal('modal2')">
+    <h3>Finger Tapping Recognition System</h3>
+    <p>Detects and classifies finger tapping patterns using AI/ML algorithms to analyze user input for research or rehabilitation purposes.
+       Tech: Python, OpenCV, TensorFlow/Keras, NumPy, Pandas</p>
+  </div>
+
+  <div class="card" onclick="openModal('modal3')">
+    <h3>RPA Invoice Management System</h3>
+    <h4>Final Year Project</h4>
+    <p>Automates the entire medical reimbursement process using Power Platform: employee submission, data extraction, verification, and approval workflow.
+       Tech: Power Apps, Power Automate, Dataverse, SharePoint, Power BI</p>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Healthcare IT Intern — Fauji Foundation ERP HMIS</h3>
+    <p>
+      Contributed as a frontend-focused intern by enhancing user interfaces, improving usability, and supporting ERP & HMIS platforms. 
+      Assisted in system upgrades, ensured data accuracy, and helped maintain seamless operations across healthcare departments,
+      applying development and problem-solving skills to real-world healthcare IT systems.
+    </p>
+  </div>
+</section>
+
+<section id="education" class="reveal">
+  <h2>Education</h2>
+  <p><strong>BS Software Engineering</strong> — UBIT, University of Karachi (FRESH GRADUATE)</p>
+  <p>Intermediate (Pre-Engineering) — First Division</p>
+  <p>Matriculation (Science) — First Division</p>
+</section>
+
+<section id="certificates" class="reveal">
+  <h2>Certificates</h2>
+  <ul>
+    <li><h4>CODEBIT Programming Competition — WANZ International</h4></li>
+    <li><h4>Google Developers Group — AI Workshop By Folio3</h4></li>
+  </ul>
+</section>
+
+<section id="contact" class="reveal">
+  <h2>Contact</h2>
+  <p>Email: ansari.mariyam116@gmail.com</p>
+  <p>Phone: 0332-2553132</p>
+  <p>LinkedIn: linkedin.com/in/mariyam-ansari-94869a246</p>
+</section>
+
+<!-- MODALS -->
+<div class="modal" id="modal1">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1')">&times;</span>
+    <h3>AI Website Scraper & Query Engine</h3>
+    <p>
+      Developed an AI-powered system that scrapes structured and unstructured web
+      content and allows natural language queries. The solution improves information
+      retrieval efficiency and eliminates manual searching.
+    </p>
+  </div>
+</div>
+
+<div class="modal" id="modal2">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2')">&times;</span>
+    <h3>Finger Tapping Recognition System</h3>
+    <p>
+      Designed a recognition-based system to detect and classify finger tapping
+      patterns by analyzing movement data and applying pattern recognition algorithms.
+    </p>
+  </div>
+</div>
+
+<div class="modal" id="modal3">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3')">&times;</span>
+    <h3>RPA Invoice Management System</h3>
+    <p>
+      Built a full invoice automation solution using Power Apps, Dataverse,
+      Power Automate, and Power BI. Features include OCR extraction, vendor validation,
+      duplicate detection, approval workflows, and reporting dashboards.
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
